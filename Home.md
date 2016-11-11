@@ -1,0 +1,1 @@
+Application for a server to stream cropped sections of movies to connected clients.
